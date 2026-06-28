@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お問い合わせ | ひとり鍋ごはん</title>
+<meta name="description" content="ひとり鍋ごはんへのお問い合わせはこちらから。">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <div class="logo">ひとり鍋ごはん <span>SOLO KITCHEN LEDGER</span></div>
+    <nav class="nav-links">
+      <a href="index.html#recipes">今週のレシピ</a>
+      <a href="index.html#tips">節約Tips</a>
+      <a href="profile.html">運営者について</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="index.html">TOP</a> / お問い合わせ</p>
+    <h1>お問い合わせ</h1>
+  </div>
+</section>
+
+<div class="page-body">
+  <div class="placeholder-note">
+    これは雛形です。下のメールアドレスと、フォームの送信先を、実際に使う連絡先に書き換えてください。
+    （フォームはこのままだと送信先が未設定の状態なので、後述の設定が必要です）
+  </div>
+
+  <h2>ご連絡について</h2>
+  <p>
+    レシピの内容に関するご質問、誤りのご指摘、掲載に関するご相談などは、
+    以下のいずれかの方法でご連絡ください。通常、2〜3営業日以内にご返信いたします。
+  </p>
+
+  <div class="contact-box">
+    <p style="margin-bottom:4px;">メールでのお問い合わせ</p>
+    <a class="email-link" href="mailto:contact@example.com">contact@example.com 宛にメールを送る</a>
+    <p style="margin-top:14px; font-size:12.5px;">※ [contact@example.com] の部分を、実際に使うメールアドレスに書き換えてください。</p>
+  </div>
+
+  <h2>フォームからのお問い合わせ</h2>
+  <p>
+    下のフォームからもご連絡いただけます。ただし、このフォームは見た目だけのサンプルで、
+    まだ実際にメールを送信する仕組みは入っていません。送信できるようにするには、次のいずれかの方法があります。
+  </p>
+  <ul>
+    <li>Googleフォームを作成し、このフォームの代わりに埋め込む（最も簡単）</li>
+    <li>Formspree・SSGForm などの「フォーム送信代行サービス」を使い、<code>&lt;form&gt;</code>タグの <code>action</code> 属性に発行されたURLを設定する</li>
+    <li>サーバー側でメール送信処理（PHPの mail() 関数など）を用意する</li>
+  </ul>
+
+  <form class="contact-form" onsubmit="event.preventDefault(); alert('このフォームはサンプルです。送信先の設定が必要です。詳しくはページ内の説明をご覧ください。');">
+    <div>
+      <label for="name">お名前</label>
+      <input id="name" name="name" type="text" placeholder="山田 花子" required>
+    </div>
+    <div>
+      <label for="email">メールアドレス</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required>
+    </div>
+    <div>
+      <label for="message">お問い合わせ内容</label>
+      <textarea id="message" name="message" placeholder="レシピの内容について質問があります。" required></textarea>
+    </div>
+    <p class="form-note">送信ボタンを押すと確認のメッセージが表示されます（送信先未設定のサンプル動作です）。</p>
+    <button type="submit">送信する</button>
+  </form>
+</div>
+
+<div class="wrap">
+  <!-- 広告枠：フッター手前のバナー -->
+  <div class="ad-slot ad-slot--footer">
+    <span class="ad-slot__label">広告 / AD</span>
+    <div class="ad-slot__body">
+      フッター手前のバナー広告がここに入ります
+      <small>728×90 もしくはレスポンシブ推奨</small>
+    </div>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap cols-3">
+    <div>
+      <h5>ひとり鍋ごはん</h5>
+      <p>一人暮らしの自炊コストを記録していくメモブログです。レシピは検証ベースで随時更新します。</p>
+    </div>
+    <div>
+      <h5>サイト情報</h5>
+      <p><a href="profile.html">運営者について</a></p>
+      <p><a href="contact.html">お問い合わせ</a></p>
+      <p><a href="privacy.html">プライバシーポリシー</a></p>
+    </div>
+    <div>
+      <h5>お知らせ</h5>
+      <p>このページの広告枠（破線で囲まれた部分）は、AdSenseなどの審査が通った時点で実際の広告に切り替わります。</p>
+    </div>
+  </div>
+  <div class="wrap legal">
+    © ひとり鍋ごはん — このサイトの価格はすべて目安です。実際の購入価格は店舗・時期により異なります。
+  </div>
+</footer>
+
+</body>
+</html>
